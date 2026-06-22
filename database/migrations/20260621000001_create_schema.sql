@@ -1,0 +1,7 @@
+-- migrate:up
+CREATE SCHEMA IF NOT EXISTS qms;
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+
+-- migrate:down
+-- DROP SCHEMA IF EXISTS qms CASCADE;

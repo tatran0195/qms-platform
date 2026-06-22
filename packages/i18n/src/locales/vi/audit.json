@@ -1,0 +1,31 @@
+{
+  "list": {
+    "title": "Nhật ký Kiểm toán",
+    "noEntries": "Không tìm thấy bản ghi kiểm toán"
+  },
+  "labels": {
+    "time": "Thời gian",
+    "action": "Hành động",
+    "entity": "Thực thể",
+    "description": "Mô tả",
+    "user": "Người dùng"
+  },
+  "entityTypes": {
+    "document": "Tài liệu",
+    "project": "Dự án",
+    "task": "Công việc",
+    "capa": "CAPA",
+    "non_conformance": "NCR",
+    "training_program": "Chương trình đào tạo",
+    "workflow_instance": "Quy trình",
+    "user": "Người dùng"
+  },
+  "actions": {
+    "create": "Tạo",
+    "update": "Cập nhật",
+    "delete": "Xóa",
+    "approve": "Phê duyệt",
+    "reject": "Từ chối",
+    "transition": "Chuyển đổi"
+  }
+}

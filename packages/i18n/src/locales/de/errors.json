@@ -1,0 +1,21 @@
+{
+  "AUTH_001": "Authentifizierung erforderlich. Bitte melden Sie sich erneut an.",
+  "AUTH_002": "Unzureichende Berechtigungen für diese Aktion.",
+  "AUTH_003": "Ungültige Anmeldeinformationen oder Konto inaktiv.",
+  "CONCURRENCY_001": "Dieser Datensatz wurde von einem anderen Benutzer geändert. Bitte aktualisieren und erneut versuchen.",
+  "VALIDATION_001": "Validierungsfehler. Bitte überprüfen Sie Ihre Eingabe.",
+  "NOT_FOUND": "{{resource}} nicht gefunden.",
+  "INTERNAL_001": "Interner Serverfehler. Bitte versuchen Sie es später erneut.",
+  "TENANT_001": "Mandant nicht angegeben oder inaktiv.",
+  "DOC_001": "Dokument konnte nicht erstellt werden.",
+  "DOC_002": "Dokumentstatuskonflikt.",
+  "DOC_003": "Dokument kann im aktuellen Status nicht eingereicht werden.",
+  "STORAGE_001": "Datei überschreitet die maximale Größe.",
+  "STORAGE_002": "Dieser Dateityp ist nicht zulässig.",
+  "STORAGE_003": "Ungültiger Dateipfad.",
+  "STORAGE_004": "Datei nicht gefunden.",
+  "WF_001": "Workflow-Validierungsfehler.",
+  "RATE_LIMIT_001": "Zu viele Anfragen. Bitte versuchen Sie es später erneut.",
+  "URL_TOO_LONG": "URL überschreitet die maximale Länge.",
+  "generic": "Ein unerwarteter Fehler ist aufgetreten."
+}

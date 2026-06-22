@@ -1,0 +1,23 @@
+{
+  "name": "@qms/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" },
+    "./locales/*": "./src/locales/*"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "i18next": "^25.2.1"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}

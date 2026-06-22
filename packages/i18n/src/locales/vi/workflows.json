@@ -1,0 +1,10 @@
+{
+  "labels": {
+    "definition": "Định nghĩa Quy trình",
+    "instance": "Phiên Quy trình",
+    "states": "Trạng thái",
+    "transitions": "Chuyển đổi",
+    "initialState": "Trạng thái ban đầu",
+    "currentState": "Trạng thái hiện tại"
+  }
+}

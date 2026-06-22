@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "ナレッジベース",
+    "newArticle": "新規記事",
+    "searchPlaceholder": "記事を検索...",
+    "noArticles": "記事が見つかりません。別のキーワードで検索してください。",
+    "views": "閲覧数"
+  }
+}

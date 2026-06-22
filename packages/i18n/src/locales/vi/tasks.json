@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Công việc",
+    "newTask": "Công việc mới",
+    "kanbanView": "Kanban",
+    "listView": "Danh sách"
+  },
+  "detail": {
+    "notFound": "Không tìm thấy công việc",
+    "taskType": "Loại công việc",
+    "priority": "Mức ưu tiên",
+    "estimatedHours": "Giờ dự kiến",
+    "description": "Mô tả",
+    "details": "Chi tiết",
+    "dueDate": "Hạn hoàn thành",
+    "version": "Phiên bản",
+    "created": "Ngày tạo",
+    "updated": "Ngày cập nhật",
+    "activity": "Hoạt động",
+    "commentsPlaceholder": "Bình luận và thời gian sẽ hiển thị ở đây",
+    "addComment": "Thêm bình luận",
+    "logTime": "Ghi thời gian",
+    "noDescription": "Chưa có mô tả."
+  }
+}

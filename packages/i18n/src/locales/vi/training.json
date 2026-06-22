@@ -1,0 +1,24 @@
+{
+  "list": {
+    "title": "Đào tạo & Năng lực",
+    "newProgram": "Chương trình mới",
+    "programsTab": "Chương trình",
+    "recordsTab": "Hồ sơ",
+    "competenciesTab": "Năng lực"
+  },
+  "labels": {
+    "code": "Mã",
+    "name": "Tên",
+    "mandatory": "Bắt buộc",
+    "hours": "Giờ",
+    "recurrence": "Lặp lại",
+    "user": "Người dùng",
+    "program": "Chương trình",
+    "score": "Điểm",
+    "passed": "Đạt",
+    "completed": "Hoàn thành",
+    "competency": "Năng lực",
+    "level": "Cấp độ",
+    "validatedBy": "Xác nhận bởi"
+  }
+}

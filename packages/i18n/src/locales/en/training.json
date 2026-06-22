@@ -1,0 +1,24 @@
+{
+  "list": {
+    "title": "Training & Competency",
+    "newProgram": "New Program",
+    "programsTab": "Programs",
+    "recordsTab": "Records",
+    "competenciesTab": "Competencies"
+  },
+  "labels": {
+    "code": "Code",
+    "name": "Name",
+    "mandatory": "Mandatory",
+    "hours": "Hours",
+    "recurrence": "Recurrence",
+    "user": "User",
+    "program": "Program",
+    "score": "Score",
+    "passed": "Passed",
+    "completed": "Completed",
+    "competency": "Competency",
+    "level": "Level",
+    "validatedBy": "Validated By"
+  }
+}

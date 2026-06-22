@@ -1,0 +1,45 @@
+{
+  "list": {
+    "title": "Quản lý Chất lượng",
+    "newCAPA": "CAPA mới",
+    "capasTab": "CAPA",
+    "ncrsTab": "Không phù hợp"
+  },
+  "detail": {
+    "notFound": "Không tìm thấy CAPA",
+    "description": "Mô tả",
+    "rootCauseAnalysis": "Phân tích Nguyên nhân gốc",
+    "noRootCause": "Chưa xác định. Bắt đầu điều tra để tìm nguyên nhân gốc.",
+    "actions": "Hành động",
+    "addAction": "Thêm hành động",
+    "actionsPlaceholder": "Hành động khắc phục và phòng ngừa sẽ hiển thị ở đây",
+    "containmentAction": "Hành động ngăn chặn",
+    "correctiveAction": "Hành động khắc phục",
+    "preventiveAction": "Hành động phòng ngừa",
+    "effectivenessResult": "Kết quả hiệu quả",
+    "actionDetails": "Chi tiết hành động",
+    "source": "Nguồn",
+    "targetDate": "Ngày mục tiêu",
+    "version": "Phiên bản",
+    "noDescription": "Chưa có mô tả."
+  },
+  "capaTypes": {
+    "corrective": "Khắc phục",
+    "preventive": "Phòng ngừa"
+  },
+  "capaSteps": {
+    "open": "Mở",
+    "investigating": "Đang điều tra",
+    "action_planned": "Đã lên kế hoạch",
+    "in_progress": "Đang thực hiện",
+    "pending_verification": "Xác minh",
+    "effectiveness_check": "Hiệu quả",
+    "closed": "Đóng"
+  },
+  "ncrTypes": {
+    "internal": "Nội bộ",
+    "external": "Bên ngoài",
+    "customer": "Khách hàng",
+    "supplier": "Nhà cung cấp"
+  }
+}

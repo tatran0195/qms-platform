@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Tasks",
+    "newTask": "New Task",
+    "kanbanView": "Kanban",
+    "listView": "List"
+  },
+  "detail": {
+    "notFound": "Task not found",
+    "taskType": "Task Type",
+    "priority": "Priority",
+    "estimatedHours": "Estimated Hours",
+    "description": "Description",
+    "details": "Details",
+    "dueDate": "Due Date",
+    "version": "Version",
+    "created": "Created",
+    "updated": "Updated",
+    "activity": "Activity",
+    "commentsPlaceholder": "Comments and time entries will appear here",
+    "addComment": "Add Comment",
+    "logTime": "Log Time",
+    "noDescription": "No description provided."
+  }
+}

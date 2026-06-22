@@ -1,0 +1,49 @@
+{
+  "list": {
+    "title": "Documents",
+    "newDocument": "New Document",
+    "noDocuments": "No documents found"
+  },
+  "create": {
+    "title": "New Document",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Document title",
+    "titleRequired": "Title is required",
+    "titleMinLength": "Min 3 characters",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Brief description of the document",
+    "categoryLabel": "Category",
+    "categoryPlaceholder": "Select category",
+    "categoryRequired": "Category is required",
+    "formatLabel": "Format",
+    "contentLabel": "Content",
+    "contentPlaceholder": "Document content (markdown supported)",
+    "contentRequired": "Content is required",
+    "tagsLabel": "Tags",
+    "tagsPlaceholder": "Add tags",
+    "createButton": "Create Document",
+    "createFailed": "Failed to create document"
+  },
+  "detail": {
+    "submitForReview": "Submit for Review",
+    "notFound": "Document not found",
+    "versionLabel": "Version",
+    "numberLabel": "Number",
+    "createdLabel": "Created",
+    "descriptionLabel": "Description"
+  },
+  "categories": {
+    "quality_manual": "Quality Manual",
+    "procedures": "Procedures",
+    "work_instructions": "Work Instructions",
+    "forms": "Forms",
+    "cae": "CAE Methods",
+    "software": "Software",
+    "audit_reports": "Audit Reports",
+    "training": "Training Records"
+  },
+  "formats": {
+    "markdown": "Markdown",
+    "html": "HTML"
+  }
+}

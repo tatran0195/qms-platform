@@ -1,0 +1,21 @@
+{
+  "AUTH_001": "Authentication required. Please sign in again.",
+  "AUTH_002": "Insufficient permissions to perform this action.",
+  "AUTH_003": "Invalid credentials or account inactive.",
+  "CONCURRENCY_001": "This record was modified by another user. Please refresh and try again.",
+  "VALIDATION_001": "Validation error. Please check your input.",
+  "NOT_FOUND": "{{resource}} not found.",
+  "INTERNAL_001": "Internal server error. Please try again later.",
+  "TENANT_001": "Tenant not specified or inactive.",
+  "DOC_001": "Failed to create document.",
+  "DOC_002": "Document state conflict.",
+  "DOC_003": "Document cannot be submitted from current state.",
+  "STORAGE_001": "File exceeds maximum allowed size.",
+  "STORAGE_002": "This file type is not allowed.",
+  "STORAGE_003": "Invalid file path.",
+  "STORAGE_004": "File not found.",
+  "WF_001": "Workflow validation error.",
+  "RATE_LIMIT_001": "Too many requests. Please try again later.",
+  "URL_TOO_LONG": "URL exceeds maximum allowed length.",
+  "generic": "An unexpected error occurred."
+}

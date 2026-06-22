@@ -1,0 +1,45 @@
+{
+  "list": {
+    "title": "Quality Management",
+    "newCAPA": "New CAPA",
+    "capasTab": "CAPAs",
+    "ncrsTab": "Non-Conformances"
+  },
+  "detail": {
+    "notFound": "CAPA not found",
+    "description": "Description",
+    "rootCauseAnalysis": "Root Cause Analysis",
+    "noRootCause": "Not yet determined. Start investigation to identify root cause.",
+    "actions": "Actions",
+    "addAction": "Add Action",
+    "actionsPlaceholder": "Corrective and preventive actions will appear here",
+    "containmentAction": "Containment Action",
+    "correctiveAction": "Corrective Action",
+    "preventiveAction": "Preventive Action",
+    "effectivenessResult": "Effectiveness Result",
+    "actionDetails": "Action Details",
+    "source": "Source",
+    "targetDate": "Target Date",
+    "version": "Version",
+    "noDescription": "No description provided."
+  },
+  "capaTypes": {
+    "corrective": "Corrective",
+    "preventive": "Preventive"
+  },
+  "capaSteps": {
+    "open": "Open",
+    "investigating": "Investigating",
+    "action_planned": "Action Planned",
+    "in_progress": "In Progress",
+    "pending_verification": "Verification",
+    "effectiveness_check": "Effectiveness",
+    "closed": "Closed"
+  },
+  "ncrTypes": {
+    "internal": "Internal",
+    "external": "External",
+    "customer": "Customer",
+    "supplier": "Supplier"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "labels": {
+    "definition": "Workflow-Definition",
+    "instance": "Workflow-Instanz",
+    "states": "Zustände",
+    "transitions": "Übergänge",
+    "initialState": "Anfangszustand",
+    "currentState": "Aktueller Zustand"
+  }
+}

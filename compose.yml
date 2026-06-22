@@ -1,0 +1,76 @@
+# compose.yml — Podman Compose compatible (YAML spec same as Docker Compose v3.8)
+# Usage: podman compose up
+
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: qms
+      POSTGRES_USER: qms_user
+      POSTGRES_PASSWORD: qms_password_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U qms_user"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Containerfile.api
+    environment:
+      NODE_ENV: development
+      PORT: 3000
+      DATABASE_URL: postgres://qms_user:qms_password_dev@postgres:5432/qms
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: dev-secret-change-in-production-32chars
+      JWT_EXPIRY: 24h
+      FRONTEND_URL: http://localhost:5173
+      STORAGE_PATH: /app/storage
+      LOG_LEVEL: debug
+      AUDIT_SECRET_KEY: dev-audit-secret-change-in-production
+      CSRF_SECRET: dev-csrf-secret-change-in-production
+      SOCKET_CORS_ORIGIN: http://localhost:5173
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./apps/api/src:/app/src
+      - ./storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: Containerfile.web
+    environment:
+      VITE_API_URL: http://localhost:3000
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  redis-data:

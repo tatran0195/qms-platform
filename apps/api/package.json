@@ -1,0 +1,51 @@
+{
+  "name": "@qms/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.0.5",
+    "@hono/zod-validator": "^0.5.0",
+    "@qms/i18n": "workspace:*",
+    "@qms/shared-types": "workspace:*",
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^5.78.0",
+    "csrf-csrf": "^4.0.3",
+    "diff": "^7.0.0",
+    "hono": "^4.12.26",
+    "i18next": "^25.10.10",
+    "i18next-fs-backend": "^2.6.6",
+    "ioredis": "^5.10.1",
+    "kysely": "^0.29.2",
+    "nodemailer": "^7.0.0",
+    "pg": "^8.20.0",
+    "pg-query-stream": "^4.14.0",
+    "socket.io": "^4.8.3",
+    "tsyringe": "^4.8.0",
+    "uuid": "^11.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/diff": "^8.0.0",
+    "@types/nodemailer": "^6.4.17",
+    "@types/pg": "^8.11.0",
+    "@types/supertest": "^6.0.3",
+    "@vitest/coverage-v8": "^4.1.9",
+    "eslint": "^9.29.0",
+    "supertest": "^7.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.34.0",
+    "vitest": "^4.1.9"
+  }
+}

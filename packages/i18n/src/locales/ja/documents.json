@@ -1,0 +1,49 @@
+{
+  "list": {
+    "title": "文書",
+    "newDocument": "新規文書",
+    "noDocuments": "文書が見つかりません"
+  },
+  "create": {
+    "title": "新規文書",
+    "titleLabel": "タイトル",
+    "titlePlaceholder": "文書タイトル",
+    "titleRequired": "タイトルは必須です",
+    "titleMinLength": "3文字以上",
+    "descriptionLabel": "説明",
+    "descriptionPlaceholder": "文書の簡単な説明",
+    "categoryLabel": "カテゴリ",
+    "categoryPlaceholder": "カテゴリを選択",
+    "categoryRequired": "カテゴリは必須です",
+    "formatLabel": "形式",
+    "contentLabel": "内容",
+    "contentPlaceholder": "文書内容（マークダウン対応）",
+    "contentRequired": "内容は必須です",
+    "tagsLabel": "タグ",
+    "tagsPlaceholder": "タグを追加",
+    "createButton": "文書を作成",
+    "createFailed": "文書の作成に失敗しました"
+  },
+  "detail": {
+    "submitForReview": "レビューに提出",
+    "notFound": "文書が見つかりません",
+    "versionLabel": "バージョン",
+    "numberLabel": "番号",
+    "createdLabel": "作成日",
+    "descriptionLabel": "説明"
+  },
+  "categories": {
+    "quality_manual": "品質マニュアル",
+    "procedures": "手順書",
+    "work_instructions": "作業指示書",
+    "forms": "様式",
+    "cae": "CAE手法",
+    "software": "ソフトウェア",
+    "audit_reports": "監査報告書",
+    "training": "教育訓練記録"
+  },
+  "formats": {
+    "markdown": "Markdown",
+    "html": "HTML"
+  }
+}

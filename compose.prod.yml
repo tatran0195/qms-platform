@@ -1,0 +1,165 @@
+# compose.prod.yml — Production Podman Compose configuration
+# Usage: podman compose -f compose.yml -f compose.prod.yml up
+#
+# Key differences from dev compose:
+# - No volume mounts for source code (uses built images)
+# - Production secrets from environment
+# - Read replica for PostgreSQL
+# - Resource limits
+# - Health checks with production timeouts
+# - Restart policies
+# - Nginx as TLS terminator with proper security headers
+# - Rate limiting at multiple layers (nginx + application)
+
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-qms}
+      POSTGRES_USER: ${POSTGRES_USER:-qms_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-qms_user}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+    # Do NOT expose port 5432 in production
+    # ports:
+    #   - "5432:5432"
+
+  # PostgreSQL read replica
+  postgres-replica:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-qms}
+      POSTGRES_USER: ${POSTGRES_USER:-qms_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+      POSTGRES_PRIMARY_HOST: postgres
+    volumes:
+      - pgdata-replica:/var/lib/postgresql/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-qms_user}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+    command: >
+      postgres
+        -c hot_standby=on
+        -c primary_conninfo="host=postgres port=5432 user=${POSTGRES_USER:-qms_user} password=${POSTGRES_PASSWORD}"
+
+  redis:
+    image: redis:7-alpine
+    command: redis-server --appendonly yes --requirepass ${REDIS_PASSWORD:?REDIS_PASSWORD must be set}
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+
+  api:
+    build:
+      context: .
+      dockerfile: Containerfile.api
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: postgres://${POSTGRES_USER:-qms_user}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-qms}?sslmode=disable
+      READ_DATABASE_URL: postgres://${POSTGRES_USER:-qms_user}:${POSTGRES_PASSWORD}@postgres-replica:5432/${POSTGRES_DB:-qms}?sslmode=disable
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set}
+      JWT_EXPIRY: ${JWT_EXPIRY:-8h}
+      FRONTEND_URL: ${FRONTEND_URL:?FRONTEND_URL must be set}
+      STORAGE_PATH: /app/storage
+      MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB:-50}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      AUDIT_SECRET_KEY: ${AUDIT_SECRET_KEY:?AUDIT_SECRET_KEY must be set}
+      CSRF_SECRET: ${CSRF_SECRET:?CSRF_SECRET must be set}
+      SOCKET_CORS_ORIGIN: ${FRONTEND_URL}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+    volumes:
+      - storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      postgres-replica:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+      replicas: 2
+    # Do NOT expose API port directly — only through nginx
+    # ports:
+    #   - "3000:3000"
+
+  web:
+    build:
+      context: .
+      dockerfile: Containerfile.web
+      args:
+        VITE_API_URL: ${FRONTEND_URL:?FRONTEND_URL must be set}
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+
+  # Nginx — TLS terminator, reverse proxy, and static file server
+  nginx:
+    image: nginx:alpine
+    volumes:
+      - ./infrastructure/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ${SSL_CERT_PATH:?SSL_CERT_PATH must be set}:/etc/nginx/ssl/tls.crt:ro
+      - ${SSL_KEY_PATH:?SSL_KEY_PATH must be set}:/etc/nginx/ssl/tls.key:ro
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - api
+      - web
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  pgdata:
+  pgdata-replica:
+  redis-data:
+  storage:

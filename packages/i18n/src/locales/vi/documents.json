@@ -1,0 +1,49 @@
+{
+  "list": {
+    "title": "Tài liệu",
+    "newDocument": "Tài liệu mới",
+    "noDocuments": "Không tìm thấy tài liệu"
+  },
+  "create": {
+    "title": "Tài liệu mới",
+    "titleLabel": "Tiêu đề",
+    "titlePlaceholder": "Tiêu đề tài liệu",
+    "titleRequired": "Tiêu đề là bắt buộc",
+    "titleMinLength": "Tối thiểu 3 ký tự",
+    "descriptionLabel": "Mô tả",
+    "descriptionPlaceholder": "Mô tả ngắn về tài liệu",
+    "categoryLabel": "Danh mục",
+    "categoryPlaceholder": "Chọn danh mục",
+    "categoryRequired": "Danh mục là bắt buộc",
+    "formatLabel": "Định dạng",
+    "contentLabel": "Nội dung",
+    "contentPlaceholder": "Nội dung tài liệu (hỗ trợ markdown)",
+    "contentRequired": "Nội dung là bắt buộc",
+    "tagsLabel": "Thẻ",
+    "tagsPlaceholder": "Thêm thẻ",
+    "createButton": "Tạo tài liệu",
+    "createFailed": "Không thể tạo tài liệu"
+  },
+  "detail": {
+    "submitForReview": "Gửi để xem xét",
+    "notFound": "Không tìm thấy tài liệu",
+    "versionLabel": "Phiên bản",
+    "numberLabel": "Số",
+    "createdLabel": "Ngày tạo",
+    "descriptionLabel": "Mô tả"
+  },
+  "categories": {
+    "quality_manual": "Sổ tay Chất lượng",
+    "procedures": "Quy trình",
+    "work_instructions": "Hướng dẫn Công việc",
+    "forms": "Biểu mẫu",
+    "cae": "Phương pháp CAE",
+    "software": "Phần mềm",
+    "audit_reports": "Báo cáo Kiểm toán",
+    "training": "Hồ sơ Đào tạo"
+  },
+  "formats": {
+    "markdown": "Markdown",
+    "html": "HTML"
+  }
+}

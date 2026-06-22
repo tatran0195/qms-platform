@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Wissensdatenbank",
+    "newArticle": "Neuer Artikel",
+    "searchPlaceholder": "Artikel suchen...",
+    "noArticles": "Keine Artikel gefunden. Versuchen Sie eine andere Suche.",
+    "views": "Aufrufe"
+  }
+}

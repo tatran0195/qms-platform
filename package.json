@@ -1,0 +1,40 @@
+{
+  "name": "qms-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "description": "QMS Platform — ISO 9001 Quality Management System for CAE Engineering & Software Development",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:api": "turbo dev --filter=@qms/api",
+    "dev:web": "turbo dev --filter=@qms/web",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "typecheck": "turbo typecheck",
+    "migrate": "dbmate up",
+    "migrate:down": "dbmate down",
+    "migrate:new": "dbmate new",
+    "migrate:status": "dbmate status",
+    "seed": "tsx scripts/seed.ts",
+    "db:reset": "dbmate down && dbmate up && tsx scripts/seed.ts",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "prettier": "^3.6.0",
+    "eslint": "^9.29.0",
+    "typescript-eslint": "^8.34.0",
+    "eslint-config-prettier": "^10.1.0",
+    "husky": "^9.1.0",
+    "lint-staged": "^16.1.0",
+    "typescript": "~6.0.3"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": ["eslint --fix", "prettier --write"],
+    "*.{json,css,md,yml}": ["prettier --write"]
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

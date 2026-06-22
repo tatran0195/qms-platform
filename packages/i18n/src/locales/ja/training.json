@@ -1,0 +1,24 @@
+{
+  "list": {
+    "title": "教育訓練・能力",
+    "newProgram": "新規プログラム",
+    "programsTab": "プログラム",
+    "recordsTab": "記録",
+    "competenciesTab": "能力"
+  },
+  "labels": {
+    "code": "コード",
+    "name": "名前",
+    "mandatory": "必須",
+    "hours": "時間",
+    "recurrence": "周期",
+    "user": "ユーザー",
+    "program": "プログラム",
+    "score": "スコア",
+    "passed": "合格",
+    "completed": "完了",
+    "competency": "能力",
+    "level": "レベル",
+    "validatedBy": "検証者"
+  }
+}

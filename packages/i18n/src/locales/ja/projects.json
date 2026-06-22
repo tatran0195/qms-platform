@@ -1,0 +1,21 @@
+{
+  "list": {
+    "title": "プロジェクト",
+    "newProject": "新規プロジェクト"
+  },
+  "detail": {
+    "notFound": "プロジェクトが見つかりません",
+    "customer": "顧客",
+    "startDate": "開始日",
+    "endDate": "終了日",
+    "description": "説明",
+    "projectDetails": "プロジェクト詳細",
+    "hqProject": "本社プロジェクト",
+    "budget": "予算",
+    "version": "バージョン",
+    "timestamps": "タイムスタンプ",
+    "created": "作成日",
+    "updated": "更新日",
+    "noDescription": "説明がありません。"
+  }
+}

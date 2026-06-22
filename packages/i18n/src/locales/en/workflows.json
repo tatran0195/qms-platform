@@ -1,0 +1,10 @@
+{
+  "labels": {
+    "definition": "Workflow Definition",
+    "instance": "Workflow Instance",
+    "states": "States",
+    "transitions": "Transitions",
+    "initialState": "Initial State",
+    "currentState": "Current State"
+  }
+}

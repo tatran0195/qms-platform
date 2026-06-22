@@ -1,0 +1,31 @@
+{
+  "list": {
+    "title": "Audit Trail",
+    "noEntries": "No audit log entries found"
+  },
+  "labels": {
+    "time": "Time",
+    "action": "Action",
+    "entity": "Entity",
+    "description": "Description",
+    "user": "User"
+  },
+  "entityTypes": {
+    "document": "Document",
+    "project": "Project",
+    "task": "Task",
+    "capa": "CAPA",
+    "non_conformance": "NCR",
+    "training_program": "Training Program",
+    "workflow_instance": "Workflow",
+    "user": "User"
+  },
+  "actions": {
+    "create": "Create",
+    "update": "Update",
+    "delete": "Delete",
+    "approve": "Approve",
+    "reject": "Reject",
+    "transition": "Transition"
+  }
+}

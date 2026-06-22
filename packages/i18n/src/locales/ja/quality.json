@@ -1,0 +1,45 @@
+{
+  "list": {
+    "title": "品質管理",
+    "newCAPA": "新規CAPA",
+    "capasTab": "CAPA",
+    "ncrsTab": "不適合"
+  },
+  "detail": {
+    "notFound": "CAPAが見つかりません",
+    "description": "説明",
+    "rootCauseAnalysis": "根本原因分析",
+    "noRootCause": "未確定。調査を開始して根本原因を特定してください。",
+    "actions": "対策",
+    "addAction": "対策を追加",
+    "actionsPlaceholder": "是正・予防対策がここに表示されます",
+    "containmentAction": "封じ込め対策",
+    "correctiveAction": "是正対策",
+    "preventiveAction": "予防対策",
+    "effectivenessResult": "有効性結果",
+    "actionDetails": "対策詳細",
+    "source": "ソース",
+    "targetDate": "目標日",
+    "version": "バージョン",
+    "noDescription": "説明がありません。"
+  },
+  "capaTypes": {
+    "corrective": "是正",
+    "preventive": "予防"
+  },
+  "capaSteps": {
+    "open": "オープン",
+    "investigating": "調査中",
+    "action_planned": "対策計画済み",
+    "in_progress": "実施中",
+    "pending_verification": "検証",
+    "effectiveness_check": "有効性確認",
+    "closed": "クローズ"
+  },
+  "ncrTypes": {
+    "internal": "内部",
+    "external": "外部",
+    "customer": "顧客",
+    "supplier": "供給者"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "list": {
+    "title": "Projekte",
+    "newProject": "Neues Projekt"
+  },
+  "detail": {
+    "notFound": "Projekt nicht gefunden",
+    "customer": "Kunde",
+    "startDate": "Startdatum",
+    "endDate": "Enddatum",
+    "description": "Beschreibung",
+    "projectDetails": "Projektdetails",
+    "hqProject": "HQ-Projekt",
+    "budget": "Budget",
+    "version": "Version",
+    "timestamps": "Zeitstempel",
+    "created": "Erstellt",
+    "updated": "Aktualisiert",
+    "noDescription": "Keine Beschreibung vorhanden."
+  }
+}

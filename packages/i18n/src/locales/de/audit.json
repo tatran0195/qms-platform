@@ -1,0 +1,31 @@
+{
+  "list": {
+    "title": "Audit-Trail",
+    "noEntries": "Keine Audit-Log-Einträge gefunden"
+  },
+  "labels": {
+    "time": "Zeit",
+    "action": "Aktion",
+    "entity": "Entität",
+    "description": "Beschreibung",
+    "user": "Benutzer"
+  },
+  "entityTypes": {
+    "document": "Dokument",
+    "project": "Projekt",
+    "task": "Aufgabe",
+    "capa": "CAPA",
+    "non_conformance": "NKR",
+    "training_program": "Schulungsprogramm",
+    "workflow_instance": "Workflow",
+    "user": "Benutzer"
+  },
+  "actions": {
+    "create": "Erstellen",
+    "update": "Aktualisieren",
+    "delete": "Löschen",
+    "approve": "Genehmigen",
+    "reject": "Ablehnen",
+    "transition": "Übergang"
+  }
+}

@@ -1,0 +1,86 @@
+# ─── QMS Platform — Podman Compose ─────────────────────────────────
+# Local development & production-like stack
+#
+# Usage:
+#   podman compose up -d           — start all services
+#   podman compose up api web      — start only API + Web
+#   podman compose logs -f api     — follow API logs
+#   podman compose down -v         — stop and remove volumes
+#
+# Requires: Podman 5.x + podman-compose or docker-compose compatibility
+
+services:
+  # ─── PostgreSQL 18 ──────────────────────────────────────────────
+  postgres:
+    image: postgres:18-alpine
+    container_name: qms-postgres
+    environment:
+      POSTGRES_USER: qms
+      POSTGRES_PASSWORD: ${PG_PASSWORD:-qms_password}
+      POSTGRES_DB: qms_platform
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U qms -d qms_platform"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # ─── Redis 7 ────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: qms-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # ─── API Server ─────────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: infrastructure/api/Containerfile
+    container_name: qms-api
+    environment:
+      NODE_ENV: ${NODE_ENV:-production}
+      PORT: 3000
+      DATABASE_URL: postgresql://qms:${PG_PASSWORD:-qms_password}@postgres:5432/qms_platform
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: ${JWT_SECRET:-change-me-to-a-32-char-secret-at-least-1234}
+      CSRF_SECRET: ${CSRF_SECRET:-change-me-to-a-32-char-csrf-secret-at-least-1234}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:8080}
+      AUDIT_SECRET_KEY: ${AUDIT_SECRET_KEY:-change-me-to-a-32-char-audit-secret-at-least-12}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ─── Web Frontend (Nginx) ───────────────────────────────────────
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/web/Containerfile
+    container_name: qms-web
+    ports:
+      - "8080:8080"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:

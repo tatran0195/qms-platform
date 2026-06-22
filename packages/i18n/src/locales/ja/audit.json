@@ -1,0 +1,31 @@
+{
+  "list": {
+    "title": "監査証跡",
+    "noEntries": "監査ログが見つかりません"
+  },
+  "labels": {
+    "time": "時刻",
+    "action": "アクション",
+    "entity": "エンティティ",
+    "description": "説明",
+    "user": "ユーザー"
+  },
+  "entityTypes": {
+    "document": "文書",
+    "project": "プロジェクト",
+    "task": "タスク",
+    "capa": "CAPA",
+    "non_conformance": "NCR",
+    "training_program": "教育プログラム",
+    "workflow_instance": "ワークフロー",
+    "user": "ユーザー"
+  },
+  "actions": {
+    "create": "作成",
+    "update": "更新",
+    "delete": "削除",
+    "approve": "承認",
+    "reject": "却下",
+    "transition": "遷移"
+  }
+}

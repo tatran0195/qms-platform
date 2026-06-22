@@ -1,0 +1,21 @@
+{
+  "AUTH_001": "Yêu cầu xác thực. Vui lòng đăng nhập lại.",
+  "AUTH_002": "Không đủ quyền thực hiện hành động này.",
+  "AUTH_003": "Thông tin đăng nhập không đúng hoặc tài khoản chưa kích hoạt.",
+  "CONCURRENCY_001": "Bản ghi đã được chỉnh sửa bởi người khác. Vui lòng làm mới và thử lại.",
+  "VALIDATION_001": "Lỗi xác thực. Vui lòng kiểm tra dữ liệu nhập.",
+  "NOT_FOUND": "Không tìm thấy {{resource}}.",
+  "INTERNAL_001": "Lỗi máy chủ nội bộ. Vui lòng thử lại sau.",
+  "TENANT_001": "Đối tác chưa được chỉ định hoặc không hoạt động.",
+  "DOC_001": "Không thể tạo tài liệu.",
+  "DOC_002": "Xung đột trạng thái tài liệu.",
+  "DOC_003": "Tài liệu không thể gửi từ trạng thái hiện tại.",
+  "STORAGE_001": "Tệp vượt quá kích thước cho phép.",
+  "STORAGE_002": "Loại tệp này không được phép.",
+  "STORAGE_003": "Đường dẫn tệp không hợp lệ.",
+  "STORAGE_004": "Không tìm thấy tệp.",
+  "WF_001": "Lỗi xác thực quy trình.",
+  "RATE_LIMIT_001": "Quá nhiều yêu cầu. Vui lòng thử lại sau.",
+  "URL_TOO_LONG": "URL vượt quá độ dài cho phép.",
+  "generic": "Đã xảy ra lỗi không mong đợi."
+}

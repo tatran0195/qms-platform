@@ -1,0 +1,10 @@
+{
+  "labels": {
+    "definition": "ワークフロー定義",
+    "instance": "ワークフローインスタンス",
+    "states": "状態",
+    "transitions": "遷移",
+    "initialState": "初期状態",
+    "currentState": "現在の状態"
+  }
+}

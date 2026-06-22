@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Knowledge Base",
+    "newArticle": "New Article",
+    "searchPlaceholder": "Search articles...",
+    "noArticles": "No articles found. Try a different search.",
+    "views": "Views"
+  }
+}

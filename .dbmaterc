@@ -1,0 +1,6 @@
+{
+  "url": "postgres://qms_user:qms_password@localhost:5432/qms?sslmode=disable",
+  "migrationsDir": "database/migrations",
+  "schemaFile": "database/schema.sql",
+  "wait": true
+}

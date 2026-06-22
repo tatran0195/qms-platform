@@ -1,0 +1,21 @@
+{
+  "list": {
+    "title": "Dự án",
+    "newProject": "Dự án mới"
+  },
+  "detail": {
+    "notFound": "Không tìm thấy dự án",
+    "customer": "Khách hàng",
+    "startDate": "Ngày bắt đầu",
+    "endDate": "Ngày kết thúc",
+    "description": "Mô tả",
+    "projectDetails": "Chi tiết dự án",
+    "hqProject": "Dự án HQ",
+    "budget": "Ngân sách",
+    "version": "Phiên bản",
+    "timestamps": "Dấu thời gian",
+    "created": "Ngày tạo",
+    "updated": "Ngày cập nhật",
+    "noDescription": "Chưa có mô tả."
+  }
+}

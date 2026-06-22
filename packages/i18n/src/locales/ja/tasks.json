@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "タスク",
+    "newTask": "新規タスク",
+    "kanbanView": "カンバン",
+    "listView": "リスト"
+  },
+  "detail": {
+    "notFound": "タスクが見つかりません",
+    "taskType": "タスク種別",
+    "priority": "優先度",
+    "estimatedHours": "予定時間",
+    "description": "説明",
+    "details": "詳細",
+    "dueDate": "期日",
+    "version": "バージョン",
+    "created": "作成日",
+    "updated": "更新日",
+    "activity": "アクティビティ",
+    "commentsPlaceholder": "コメントと作業時間がここに表示されます",
+    "addComment": "コメント追加",
+    "logTime": "時間を記録",
+    "noDescription": "説明がありません。"
+  }
+}

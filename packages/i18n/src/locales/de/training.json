@@ -1,0 +1,24 @@
+{
+  "list": {
+    "title": "Schulung & Kompetenz",
+    "newProgram": "Neues Programm",
+    "programsTab": "Programme",
+    "recordsTab": "Aufzeichnungen",
+    "competenciesTab": "Kompetenzen"
+  },
+  "labels": {
+    "code": "Code",
+    "name": "Name",
+    "mandatory": "Pflicht",
+    "hours": "Stunden",
+    "recurrence": "Wiederholung",
+    "user": "Benutzer",
+    "program": "Programm",
+    "score": "Punktzahl",
+    "passed": "Bestanden",
+    "completed": "Abgeschlossen",
+    "competency": "Kompetenz",
+    "level": "Stufe",
+    "validatedBy": "Validiert von"
+  }
+}

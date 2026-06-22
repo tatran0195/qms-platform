@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Aufgaben",
+    "newTask": "Neue Aufgabe",
+    "kanbanView": "Kanban",
+    "listView": "Liste"
+  },
+  "detail": {
+    "notFound": "Aufgabe nicht gefunden",
+    "taskType": "Aufgabentyp",
+    "priority": "Priorität",
+    "estimatedHours": "Geschätzte Stunden",
+    "description": "Beschreibung",
+    "details": "Details",
+    "dueDate": "Fälligkeitsdatum",
+    "version": "Version",
+    "created": "Erstellt",
+    "updated": "Aktualisiert",
+    "activity": "Aktivität",
+    "commentsPlaceholder": "Kommentare und Zeiterfassungen werden hier angezeigt",
+    "addComment": "Kommentar hinzufügen",
+    "logTime": "Zeit erfassen",
+    "noDescription": "Keine Beschreibung vorhanden."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "list": {
+    "title": "Qualitätsmanagement",
+    "newCAPA": "Neue CAPA",
+    "capasTab": "CAPAs",
+    "ncrsTab": "Nichtkonformitäten"
+  },
+  "detail": {
+    "notFound": "CAPA nicht gefunden",
+    "description": "Beschreibung",
+    "rootCauseAnalysis": "Ursachenanalyse",
+    "noRootCause": "Noch nicht bestimmt. Untersuchung starten, um die Ursache zu identifizieren.",
+    "actions": "Maßnahmen",
+    "addAction": "Maßnahme hinzufügen",
+    "actionsPlaceholder": "Korrektur- und Vorbeugungsmaßnahmen werden hier angezeigt",
+    "containmentAction": "Eindämmungsmaßnahme",
+    "correctiveAction": "Korrekturmaßnahme",
+    "preventiveAction": "Vorbeugungsmaßnahme",
+    "effectivenessResult": "Wirksamkeitsergebnis",
+    "actionDetails": "Maßnahmendetails",
+    "source": "Quelle",
+    "targetDate": "Zieldatum",
+    "version": "Version",
+    "noDescription": "Keine Beschreibung vorhanden."
+  },
+  "capaTypes": {
+    "corrective": "Korrektiv",
+    "preventive": "Präventiv"
+  },
+  "capaSteps": {
+    "open": "Offen",
+    "investigating": "Untersuchung",
+    "action_planned": "Maßnahme geplant",
+    "in_progress": "In Bearbeitung",
+    "pending_verification": "Prüfung",
+    "effectiveness_check": "Wirksamkeit",
+    "closed": "Geschlossen"
+  },
+  "ncrTypes": {
+    "internal": "Intern",
+    "external": "Extern",
+    "customer": "Kunde",
+    "supplier": "Lieferant"
+  }
+}

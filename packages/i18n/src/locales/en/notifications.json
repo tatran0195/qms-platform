@@ -1,0 +1,8 @@
+{
+  "labels": {
+    "title": "Notifications",
+    "markRead": "Mark as Read",
+    "markAllRead": "Mark All as Read",
+    "noNew": "No new notifications"
+  }
+}

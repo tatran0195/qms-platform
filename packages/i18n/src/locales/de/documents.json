@@ -1,0 +1,49 @@
+{
+  "list": {
+    "title": "Dokumente",
+    "newDocument": "Neues Dokument",
+    "noDocuments": "Keine Dokumente gefunden"
+  },
+  "create": {
+    "title": "Neues Dokument",
+    "titleLabel": "Titel",
+    "titlePlaceholder": "Dokumenttitel",
+    "titleRequired": "Titel ist erforderlich",
+    "titleMinLength": "Mindestens 3 Zeichen",
+    "descriptionLabel": "Beschreibung",
+    "descriptionPlaceholder": "Kurze Beschreibung des Dokuments",
+    "categoryLabel": "Kategorie",
+    "categoryPlaceholder": "Kategorie wählen",
+    "categoryRequired": "Kategorie ist erforderlich",
+    "formatLabel": "Format",
+    "contentLabel": "Inhalt",
+    "contentPlaceholder": "Dokumentinhalt (Markdown unterstützt)",
+    "contentRequired": "Inhalt ist erforderlich",
+    "tagsLabel": "Schlagwörter",
+    "tagsPlaceholder": "Schlagwörter hinzufügen",
+    "createButton": "Dokument erstellen",
+    "createFailed": "Dokument konnte nicht erstellt werden"
+  },
+  "detail": {
+    "submitForReview": "Zur Prüfung einreichen",
+    "notFound": "Dokument nicht gefunden",
+    "versionLabel": "Version",
+    "numberLabel": "Nummer",
+    "createdLabel": "Erstellt",
+    "descriptionLabel": "Beschreibung"
+  },
+  "categories": {
+    "quality_manual": "Qualitätshandbuch",
+    "procedures": "Verfahrensanweisungen",
+    "work_instructions": "Arbeitsanweisungen",
+    "forms": "Formulare",
+    "cae": "CAE-Methoden",
+    "software": "Software",
+    "audit_reports": "Auditberichte",
+    "training": "Schulungsunterlagen"
+  },
+  "formats": {
+    "markdown": "Markdown",
+    "html": "HTML"
+  }
+}
